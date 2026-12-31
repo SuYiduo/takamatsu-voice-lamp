@@ -1,0 +1,12 @@
+# Keil build artifacts
+Objects/*.o
+Objects/*.d
+Objects/*.crf
+Objects/*.lst
+Objects/*.mp
+Objects/*.axf
+Objects/*.lnp
+Listings/*.map
+Listings/*.lst
+*.uvguix.*
+build.log
